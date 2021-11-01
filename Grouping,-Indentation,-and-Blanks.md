@@ -43,6 +43,27 @@ Better:
 
 # Blanks
 
+## 🌑 Except in table or math mode, avoid using `\\`
+
+Using `\\` incorrectly will cause underfill hboxes. If you want to make a new paragraph, insert a blank line to achieve that.
+
+If you are interested, here's a link: [Why blank line and not `\\`?](https://tex.stackexchange.com/questions/66495/best-choice-between-using-or-leaving-space-after-each-paragraph-to-end-the-pa)
+
+### Example
+
+Bad:
+```tex
+Paragraph 1 ... \\
+Paragraph 2 ...
+```
+
+Better:
+```tex
+Paragraph 1 ...
+
+Paragraph 2 ...
+```
+
 ## 🌗 Give line breaks to start of a question (for PYPs)
 
 All `\question` and `\part[...]` must have their own line.
