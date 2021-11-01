@@ -1,5 +1,3 @@
-# LaTeX Coding Standard
-
 Legend:
 - 🌑 Basic
 - 🌓 Intermediate
