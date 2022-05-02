@@ -1,6 +1,8 @@
 ## 目錄
 * [群組、縮排與間隔][indentation]
 * [數學與方程式][math]
+* [常見錯字][typos]
 
 [indentation]: https://github.com/cosmsstar/latex-code-style/wiki/%E7%BE%A4%E7%B5%84%E3%80%81%E7%B8%AE%E6%8E%92%E8%88%87%E9%96%93%E9%9A%94
 [math]: https://github.com/cosmsstar/latex-code-style/wiki/%E6%95%B8%E5%AD%B8%E8%88%87%E6%96%B9%E7%A8%8B%E5%BC%8F
+[typo]: https://github.com/cosmsstar/latex-code-style/wiki/%E5%B8%B8%E8%A6%8B%E9%8C%AF%E5%AD%97
