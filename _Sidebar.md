@@ -5,6 +5,7 @@
 * [單位和化學式][unit]
 * [TikZ][tikz]
 * [考古題][pyp]
+* [其他][others]
 * [文法][grammar]
 * [常見錯字][typos]
 
@@ -14,5 +15,6 @@
 [unit]: https://github.com/cosmsstar/latex-code-style/wiki/%E5%96%AE%E4%BD%8D%E5%92%8C%E5%8C%96%E5%AD%B8%E5%BC%8F
 [tikz]: https://github.com/cosmsstar-a8a03a16de79/latex-code-style/wiki/TikZ
 [pyp]: https://github.com/cosmsstar-a8a03a16de79/latex-code-style/wiki/%E8%80%83%E5%8F%A4%E9%A1%8C%E7%89%B9%E6%9C%89
+[others]: https://github.com/cosmsstar-a8a03a16de79/latex-code-style/wiki/%E5%85%B6%E4%BB%96
 [grammar]: https://github.com/cosmsstar/latex-code-style/wiki/%E6%96%87%E6%B3%95
 [typos]: https://github.com/cosmsstar/latex-code-style/wiki/%E5%B8%B8%E8%A6%8B%E9%8C%AF%E5%AD%97
